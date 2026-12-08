@@ -108,11 +108,10 @@
         const config = await configRes.json();
 
         const baseUrl = config.supabaseUrl.replace(/\/+$/, "");
-        const headers = {
-          apikey: config.supabaseAnonKey,
-          Authorization: `Bearer ${config.supabaseAnonKey}`,
-          "Content-Type": "application/json"
-        };
+       const headers = {
+  apikey: config.supabaseKey,
+  "Content-Type": "application/json"
+     };
 
         // Fetch all tasks and all categories in parallel
         const [tasksRes, categoriesRes] = await Promise.all([
