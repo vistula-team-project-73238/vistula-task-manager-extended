@@ -1,0 +1,12 @@
+body { font-family: system-ui, sans-serif; background: #f4f5f7; margin: 0; }
+main { max-width: 760px; margin: 0 auto; padding: 1rem; }
+section { background: #fff; padding: 1rem; margin-bottom: 1rem; border-radius: 8px; }
+form, section > label { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+input, select, button { padding: .5rem; font-size: 1rem; }
+button { cursor: pointer; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { display: flex; gap: .5rem; align-items: center; padding: .5rem 0; border-bottom: 1px solid #eee; }
+li .info { flex: 1; }
+li.done .title { text-decoration: line-through; color: #888; }
+.badge { background: #dbeafe; border-radius: 999px; padding: 0 .6rem; font-size: .85rem; }
+#message { color: #b91c1c; min-height: 1.2em; }
